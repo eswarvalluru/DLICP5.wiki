@@ -1,7 +1,7 @@
 # DEEP LEARNING ICP5
 
-NAME:ESWAR VALLURU
-CLASS ID:27
+### NAME:ESWAR VALLURU
+### CLASS ID:27
 Lesson Overview:
 In this lesson, I have learned the types of ANNs and Recurrent Neural Network.
 
